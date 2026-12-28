@@ -1,0 +1,6 @@
+# Mitschnitte sind Binaerdaten und muessen Byte fuer Byte erhalten bleiben
+tests/captures/*.bin binary
+*.py text eol=lf
+*.md text eol=lf
+*.service text eol=lf
+*.ps1 text eol=crlf

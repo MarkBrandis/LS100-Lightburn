@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# systemd unit for ls100-bridge: starts the bridge at boot and sends jobs to the machine.
+# Written for a user "laser" with the code in /home/laser/ls100-bridge - change both if yours differ.
+# The number after --max-power is the upper power limit in percent.
+#
+#   sudo cp ls100-bridge.service /etc/systemd/system/
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now ls100-bridge
+
+[Unit]
+Description=LS100-Bridge fuer LightBurn
+After=network.target
+
+[Service]
+User=laser
+SupplementaryGroups=lp
+WorkingDirectory=/home/laser/ls100-bridge
+ExecStart=/usr/bin/python3 -u /home/laser/ls100-bridge/ls100_bridge.py serve --device /dev/usb/lp0 --max-power 100
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
