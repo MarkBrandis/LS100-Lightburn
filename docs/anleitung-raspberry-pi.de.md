@@ -255,4 +255,4 @@ Ein systemd-Dienst startet die Bridge bei jedem Einschalten des Pi von selbst, m
 - [LightBurn: GRBL Network Connection Setup](https://docs.lightburnsoftware.com/Guides/GRBLNetworkConnection/): Gerät anlegen in Schritt 5
 - [LightBurn: GRBL Communication Problems](https://docs.lightburnsoftware.com/Troubleshooting/GRBLCommunicationProblems.html): Network Port, Vorgabe 23
 
-Stand 28.12.2026. Geprüft mit einem Raspberry Pi 3 Model B und LightBurn 1.5.01 (deutsche Oberfläche): Rechentest, Trockenlauf und Jobs aus LightBurn an die Maschine. Nicht geprüft: Schritt 3 mit `git` (im Test kam das Programm als ZIP-Datei auf den Pi) und der Dienst aus Schritt 8 (die Datei ist nur auf Schreibfehler geprüft).
+Stand 28.12.2026. Geprüft mit einem Raspberry Pi 3 Model B und LightBurn 1.5.01 (deutsche Oberfläche): Rechentest, Trockenlauf, Jobs aus LightBurn an die Maschine und der Dienst aus Schritt 8. Nicht geprüft: Schritt 3 mit `git` (im Test kam das Programm als ZIP-Datei auf den Pi).
